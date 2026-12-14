@@ -1,0 +1,5 @@
+*.pdf
+*.png
+_original_submission/
+.ipynb_checkpoints/
+.DS_Store
